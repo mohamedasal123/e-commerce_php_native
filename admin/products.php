@@ -12,14 +12,12 @@ include "include/slide.php" ;
 				<li><a href="#">
 					<em  class="fa-brands fa-free-code-camp"></em>
 				</a></li>
-				<li class="active">Products</li>
+				
 			</ol>
 		</div><!--/.row-->
 		
 		<div class="row">
-			<div class="col-lg-12">
-				<h1 class="page-header">Products</h1>
-			</div>
+			
 		</div><!--/.row-->
         <!--  -->
 
